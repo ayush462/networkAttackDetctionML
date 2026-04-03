@@ -1,0 +1,7 @@
+scapy
+fastapi
+uvicorn
+scikit-learn
+pandas
+networkx
+numpy
